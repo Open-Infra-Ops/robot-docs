@@ -17,6 +17,7 @@
 | repo-owners-cache | master / 1 |  | | | 
 | sync-repository-file | main / 1 |  | | | 
 | repo-file-cache | master / 1 |  | | | 
+| sync-file-server | master / 1 |  | | | 
 
 ### ascend 机器人
 | 代码仓 | 分支/分支数 | 功能 | 现状 | 备注 | 
