@@ -1,0 +1,1172 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+.AlignLeft { text-align: left; }
+.AlignCenter { text-align: center; }
+.AlignRight { text-align: right; }
+body { font-family: sans-serif; font-size: 11pt; }
+img.AutoScale { max-width: 100%; max-height: 100%; }
+td { vertical-align: top; padding-left: 4px; padding-right: 4px; }
+
+tr.SectionGap td { font-size: 4px; border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionAll td { border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionBegin td { border-left: none; border-top: none; border-right: 1px solid Black; }
+tr.SectionEnd td { border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionMiddle td { border-left: none; border-top: none; border-right: 1px solid Black; }
+tr.SubsectionAll td { border-left: none; border-top: none; border-bottom: 1px solid Gray; border-right: 1px solid Black; }
+tr.SubsectionEnd td { border-left: none; border-top: none; border-bottom: 1px solid Gray; border-right: 1px solid Black; }
+table.fc { border-top: 1px solid Black; border-left: 1px solid Black; width: 100%; font-family: monospace; font-size: 10pt; }
+td.TextItemInsigMod { color: #000000; background-color: #EEEEFF; }
+td.TextItemInsigOrphan { color: #000000; background-color: #FAEEFF; }
+td.TextItemNum { color: #696969; background-color: #F0F0F0; }
+td.TextItemSame { color: #000000; background-color: #FFFFFF; }
+td.TextItemSigMod { color: #000000; background-color: #FFE3E3; }
+td.TextItemSigOrphan { color: #000000; background-color: #F1E3FF; }
+.TextSegInsigDiff { color: #0000FF; }
+.TextSegReplacedDiff { color: #0000FF; font-style: italic; }
+.TextSegSigDiff { color: #FF0000; }
+td.TextItemInsigAdd { color: #000000; background-color: #EEEEFF; }
+td.TextItemInsigDel { color: #000000; background-color: #EEEEFF; text-decoration: line-through; }
+td.TextItemSigAdd { color: #000000; background-color: #FFE3E3; }
+td.TextItemSigDel { color: #000000; background-color: #FFE3E3; text-decoration: line-through; }
+</style>
+<title>Text Compare</title>
+</head>
+<body>
+Text Compare<br>
+Produced: 2024/11/20 15:29:15<br>
+&nbsp; &nbsp;
+<br>
+Mode:&nbsp; All &nbsp;
+<br>
+Left file: D:\Project\gitee\openeuler\openEuler-Advisor\advisors\helper\reviewer_checklist.yaml &nbsp;
+<br>
+Right file: D:\Project\github\opensourceways\robot-openeuler-ci-tools\advisors\helper\reviewer_checklist.yaml &nbsp;
+<br>
+<table class="fc" cellspacing="0" cellpadding="0">
+<tr class="SectionBegin">
+<td class="TextItemSame">basic:</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">basic:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; PRSubmissionSPEC:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; PRSubmissionSPEC:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-title-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-title-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR的标题清晰易懂</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR的标题清晰易懂</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 提交标题应该一句话说明本提交实现的内容。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 提交标题应该一句话说明本提交实现的内容。</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-content-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-content-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR的内容描述详细具体</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR的内容描述详细具体</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 提交的描述应该用一段话说明本提交的背景和实现原理。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 提交的描述应该用一段话说明本提交的背景和实现原理。</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-consistency-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-consistency-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR和实际代码修改和内容描述一致</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR和实际代码修改和内容描述一致</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 提交的说明文字应该和实际代码修改内容保持一致。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 提交的说明文字应该和实际代码修改内容保持一致。</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">name:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR-clean-submission</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">condition:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">null</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">claim:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">应当一个</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">完成一件事情</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">explain:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">应当完成一件有意义的事情，不应该把一个修改目标拆成多个</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR，也不应该把太多修改目标整合在一个</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">中。不建议对过于简单的工作单独发起</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR。</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp; </span><span class="TextSegSigDiff">-</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-standard-check</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-standard-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR符合gitee的规范检查要求</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR符合gitee的规范检查要求</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 码云对提交的缺陷扫描、规范扫描告警每一条都需要确认。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 码云对提交的缺陷扫描、规范扫描告警每一条都需要确认。</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionAll">
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; name: PR-<span class="TextSegSigDiff">CI</span><span class="TextSegSigDiff">-re</span>su<span class="TextSegSigDiff">lt</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; name: PR-<span class="TextSegSigDiff">one-</span>su<span class="TextSegSigDiff">bmission</span></td>
+</tr>
+<tr class="SectionAll">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; claim: PR<span class="TextSegSigDiff">应该通过所有CI测试，包括不同架构的</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">check_install</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">测试</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; claim: <span class="TextSegSigDiff">建议</span>PR<span class="TextSegSigDiff">中只</span><span class="TextSegSigDiff">有一次提交</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; explain: <span class="TextSegSigDiff">c</span><span class="TextSegSigDiff">h</span><span class="TextSegSigDiff">e</span><span class="TextSegSigDiff">ck_</span>con<span class="TextSegSigDiff">s</span>iste<span class="TextSegSigDiff">ncy</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">由于基础设施问题可忽略，其他CI项目如失败必须给出说明。</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; explain: <span class="TextSegSigDiff">如果PR中包含多次提交，建议整合成一个，保持提交记录整洁。[[Gitee</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">work</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">flow](https://gitee.com/openeuler/</span>co<span class="TextSegSigDiff">mmu</span>ni<span class="TextSegSigDiff">ty/blob/ma</span>ste<span class="TextSegSigDiff">r/zh/contributors/G</span><span class="TextSegSigDiff">itee-workflow.md)]</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-temp-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-temp-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: new-file-add</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: new-file-add</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR中不包含临时文件</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: PR中不包含临时文件</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 不能提交临时或无用文件。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 不能提交临时或无用文件。</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; CleanCode:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; CleanCode:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: static-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: static-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: code-modified</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: code-modified</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新增代码符合规范要求</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新增代码符合规范要求</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 修改涉及代码使用 {lang} 语言开发，建议使用 {checker} 检查并清零告警。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 修改涉及代码使用 {lang} 语言开发，建议使用 {checker} 检查并清零告警。</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; OpenSourceCompliance:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; OpenSourceCompliance:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: license-check-001</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: license-check-001</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: new-file-add</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: new-file-add</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新增代码文件起始包含License信息</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新增代码文件起始包含License信息</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 代码文件开头需要有Copyright和License信息，所使用的License需和本项目使用的License兼容。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 代码文件开头需要有Copyright和License信息，所使用的License需和本项目使用的License兼容。</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: license-check-002</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: license-check-002</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: license-change</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: license-change</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新License与openEuler兼容</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新License与openEuler兼容</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: spec中License变化，需确保新的License授权与openEuler兼容。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: spec中License变化，需确保新的License授权与openEuler兼容。</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; SecurityPrivacy:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; SecurityPrivacy:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: sensitive-info-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: sensitive-info-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: code-modified</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: code-modified</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新增代码不包含密码、口令、token、密钥等敏感数据</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新增代码不包含密码、口令、token、密钥等敏感数据</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 提交的代码不应包含密码等敏感数据。</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 提交的代码不应包含密码等敏感数据。</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; Compatibility:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; Compatibility:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: compatibility-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: compatibility-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: version-change</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: version-change</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新版本能兼容老版本</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 新版本能兼容老版本</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: spec中version版本变化，非master分支软件版本升级需考虑兼容性</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: spec中version版本变化，非master分支软件版本升级需考虑兼容性</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">src-openeuler:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">src-openeuler:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; PackageSubmission:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; PackageSubmission:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-latest-version</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-latest-version</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 提交到 master 分支的新版本，是否已经是主线最新的</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 提交到 master 分支的新版本，是否已经是主线最新的</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 原则上 master 分支要求必须是最新的社区上游版本</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 原则上 master 分支要求必须是最新的社区上游版本</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod">&nbsp; -</td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemInsigMod">&nbsp; -<span class="TextSegInsigDiff">&nbsp;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">name:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR-upgrade-check</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">condition:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">null</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">claim:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">版本升级中的差异应当分析说明</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">explain:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">compare_package的结果应当给出分析，保证版本差异的可理解。</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp; </span><span class="TextSegSigDiff">-</span><span class="TextSegInsigDiff">&nbsp;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-increamental-rls</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-increamental-rls</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: Version.Release 是否递增</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: Version.Release 是否递增</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 如果Version.Release回退会给升级带来麻烦。如果Version不变则Release增加，如果Version增加则Release归零</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 如果Version.Release回退会给升级带来麻烦。如果Version不变则Release增加，如果Version增加则Release归零</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-license</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-license</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; claim: <span class="TextSegSigDiff">CI</span><span class="TextSegInsigDiff"> </span>License<span class="TextSegSigDiff">检查</span>是否正确</td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; claim: License<span class="TextSegSigDiff">域设置</span>是否正确</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; explain: License<span class="TextSegSigDiff">错误必须解决</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; explain: <span class="TextSegSigDiff">原则上</span><span class="TextSegInsigDiff"> </span>License<span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">应是</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">SPDX</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">中已知标准</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-source-integerity</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-source-integerity</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 源码包完整来自可信的上游</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 源码包完整来自可信的上游</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: Source0等应该是完整的 URL，来自社区上游的代码托管地址。URL下载得到的源码包与 PR 中提供的二进制完全一致</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: Source0等应该是完整的 URL，来自社区上游的代码托管地址。URL下载得到的源码包与 PR 中提供的二进制完全一致</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-clean-description</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-clean-description</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: description 部分清晰可读</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: description 部分清晰可读</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 如 description 部分为自动抓取生成，需要做清理</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 如 description 部分为自动抓取生成，需要做清理</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-openEuler-clean</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-openEuler-clean</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 不包含无意义的冗余判断</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 不包含无意义的冗余判断</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: spec 文件中不应该包含对 openEuler 环境无意义宏判断</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: spec 文件中不应该包含对 openEuler 环境无意义宏判断</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-selftest</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-selftest</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 是否有 %check 内容</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 是否有 %check 内容</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: RPM 应该尽量包含自验证测试用例</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: RPM 应该尽量包含自验证测试用例</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-doc</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-doc</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 是否应单独生成-help子包</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: 是否应单独生成-help子包</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 若文档内容多，则应独立生成 -help 子包</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: 若文档内容多，则应独立生成 -help 子包</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-changelog</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: PR-changelog</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: null</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: changelog 记录是否合理</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: changelog 记录是否合理</td>
+</tr>
+<tr class="SectionAll">
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; explain: Changelog 格式要符合要求，变更记录易于阅读理解<span class="TextSegSigDiff">。如果是版本升级，需要简单摘要说明升级带来的变化。</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; explain: Changelog 格式要符合要求，变更记录易于阅读理解</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">customization:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">customization:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; community:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; community:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: sanity_check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: sanity_check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: sanity_check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: sanity_check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;&quot;&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;&quot;&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; cmd: &quot;python3 ci-scripts/sanity_check.py .&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; cmd: &quot;python3 ci-scripts/sanity_check.py .&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; failed:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; failed:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;PR必须通过CI检查&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;PR必须通过CI检查&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;sanity_check.py 在这个 PR 中发现错误。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;sanity_check.py 在这个 PR 中发现错误。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; success:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; success:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;所有变更的代码仓都被恰当的 SIG 管理&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;所有变更的代码仓都被恰当的 SIG 管理&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;代码仓应当由有能力且有意愿的SIG管理，同一类的软件尽量归属同一个SIG。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;代码仓应当由有能力且有意愿的SIG管理，同一类的软件尽量归属同一个SIG。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; lgtm-chk:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; lgtm-chk:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;{sig}的维护者同意变更&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;{sig}的维护者同意变更&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;需要 {owners} 中至少一人在PR的review中留下 \&quot;/lgtm\&quot; 表示确认。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;需要 {owners} 中至少一人在PR的review中留下 \&quot;/lgtm\&quot; 表示确认。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; dlt-chk:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; dlt-chk:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;已确认删除 {repo} &quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;已确认删除 {repo} &quot;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;为了保证兼容性，技术委员会建议将 {repo} 移动到 sig-recycle 管理一段时间，给用户切换时间。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;为了保证兼容性，技术委员会建议将 {repo} 移动到 sig-recycle 管理一段时间，给用户切换时间。&quot;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp; </span><span class="TextSegSigDiff">-</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">name:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">single-submission</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">condition:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">null</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">claim:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">建议PR中只有一次提交</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">explain:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">如果PR中包含多次提交，建议整合成一个，保持提交记录整洁。[[Gitee</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">work</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">flow](https://gitee.com/openeuler/community/blob/master/zh/contributors/Gitee-workflow.md)]</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: maintainer-add-explain</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: maintainer-add-explain</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: maintainer-change</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: maintainer-change</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;如果新增维护者，已对他/她的能力做客观说明&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;如果新增维护者，已对他/她的能力做客观说明&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;PR提交者需要提出相应的举证说明维护者候选人的技术能力与社区活跃程度。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;PR提交者需要提出相应的举证说明维护者候选人的技术能力与社区活跃程度。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: maintainer-change-lgtm</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: maintainer-change-lgtm</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: maintainer-change</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: maintainer-change</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;{sig} 中的其他维护者已同意增加/删除维护者&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;{sig} 中的其他维护者已同意增加/删除维护者&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;需要 {owners} 中至少两人代表在此 PR 的 review 中留下 \&quot;/lgtm\&quot; 表示确认同意接纳或者移除维护者。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;需要 {owners} 中至少两人代表在此 PR 的 review 中留下 \&quot;/lgtm\&quot; 表示确认同意接纳或者移除维护者。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: sig-update-lgtm</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: sig-update-lgtm</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: sig-update</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: sig-update</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;{sig} 已同意更新 SIG 信息&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;{sig} 已同意更新 SIG 信息&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;{owners} 中是否有代表通过在此 PR 的 review 中留下 \&quot;/lgtm\&quot; 表示同意。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;{owners} 中是否有代表通过在此 PR 的 review 中留下 \&quot;/lgtm\&quot; 表示同意。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-info-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-info-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;已正确提供代码仓上游信息&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;已正确提供代码仓上游信息&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;使用软件社区的正式官方网址，或者无单独正式官网的情况下，提供主流代码托管商上面对应的项目网址（如github）。不可使用maven等托管库作为官方网址。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;使用软件社区的正式官方网址，或者无单独正式官网的情况下，提供主流代码托管商上面对应的项目网址（如github）。不可使用maven等托管库作为官方网址。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-name-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-name-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;代码仓名称规范&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;代码仓名称规范&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;代码仓名称必须和上游官网/社区保持一致，不可随意命名。不允许以软件包中的子模块作为代码仓名。当软件是某个语言的开发库时，可以使用前缀予以规范化管理（如 python-，perl-等）。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;代码仓名称必须和上游官网/社区保持一致，不可随意命名。不允许以软件包中的子模块作为代码仓名。当软件是某个语言的开发库时，可以使用前缀予以规范化管理（如 python-，perl-等）。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: upstream-lifecycle-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: upstream-lifecycle-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;新引入代码仓的上游仍处于生命周期内&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;新引入代码仓的上游仍处于生命周期内&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;已经衰退的软件，生命周期结束，社区停运，或超过5年没有任何更新的软件，原则上不引入openEuler。如果提交者认为非常有必要，可以考虑在 openeuler 中 fork 以后独立维护。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;已经衰退的软件，生命周期结束，社区停运，或超过5年没有任何更新的软件，原则上不引入openEuler。如果提交者认为非常有必要，可以考虑在 openeuler 中 fork 以后独立维护。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-license-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-license-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;新引入的代码仓的 License 授权与 openEuler 兼容&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;新引入的代码仓的 License 授权与 openEuler 兼容&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;openEuler只能接纳可以被允许集成的软件。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;openEuler只能接纳可以被允许集成的软件。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-copyright-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-copyright-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-introduce</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;新引入的代码仓有 Copyright 信息&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;新引入的代码仓有 Copyright 信息&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;我们期望软件有明确的 Copyright 信息。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;我们期望软件有明确的 Copyright 信息。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-ownership-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: repo-ownership-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-ownership-change</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: repo-ownership-change</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;{repos} 从 **{sig1}** 移交到 **{sig2}** ，需要双方sig中至少各有一位owner同意&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;{repos} 从 **{sig1}** 移交到 **{sig2}** ，需要双方sig中至少各有一位owner同意&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;需要 **{sig1}** 的 {owners1} 及 **{sig2}** 的 {owners2} 各有至少一名owner代表在此 PR 中留下 \&quot;/lgtm\&quot; 表示同意移交。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;需要 **{sig1}** 的 {owners1} 及 **{sig2}** 的 {owners2} 各有至少一名owner代表在此 PR 中留下 \&quot;/lgtm\&quot; 表示同意移交。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; to_recycle:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; to_recycle:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;{repos} 从 **{sig1}** 移交到 **{sig2}** ，需要**sig-release-management**有代表同意&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; claim: &quot;{repos} 从 **{sig1}** 移交到 **{sig2}** ，需要**sig-release-management**有代表同意&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;{repos}存在除master外的其它保护分支，需要**sig-release-management**的 {owners} 中至少一名owner代表在此 PR 中留下 \&quot;/lgtm\&quot; 表示同意。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp;&nbsp; explain: &quot;{repos}存在除master外的其它保护分支，需要**sig-release-management**的 {owners} 中至少一名owner代表在此 PR 中留下 \&quot;/lgtm\&quot; 表示同意。&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp; -</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp; -</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: branch-check</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; name: branch-check</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: new-branch-add</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; condition: new-branch-add</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;代码仓增加非 master 分支，要得到Release Management团队同意&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; claim: &quot;代码仓增加非 master 分支，要得到Release Management团队同意&quot;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;代码仓的非master分支会被发布版本构建使用，因此需要 {owners} 中至少一人在PR的review中留下 \&quot;/lgtm\&quot; 表示确认。&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; explain: &quot;代码仓的非master分支会被发布版本构建使用，因此需要 {owners} 中至少一人在PR的review中留下 \&quot;/lgtm\&quot; 表示确认。&quot;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">-+</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp; </span><span class="TextSegSigDiff">-</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">name:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">repo-blacklist-check</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">condition:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">repo-blacklist-change</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">claim:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;软件包Blacklist确认&quot;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">explain:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;制品仓被删除或移到sig-recycle，需要完成Blacklist([Blacklist-software](https://gitee.com/openeuler/community/blob/master/zh/technical-committee/governance/blacklist-software.yaml))确认。&quot;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemInsigMod">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp; </span><span class="TextSegSigDiff">-</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">name:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">sig-info-check</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">condition:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">sig-info-change</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">claim:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;增加/修改sig-info.yaml，要得到{sig}的维护者同意&quot;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">explain:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;需要</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">{maintainers}</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">中至少一人代表在此</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">的</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">review</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">中留下</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">\&quot;/lgtm\&quot;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">表示确认同意增加/修改sig-info.yaml。&quot;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp; </span><span class="TextSegSigDiff">-</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">name:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">new-members-confirmation</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">condition:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">new-members-add</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">claim:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;在sig-info.yaml中新增成员（maintainer,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">committer,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">repo_admin），要得到所有新增成员的同意&quot;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">explain:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;需要</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">{new_members}</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">等所有人在此</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">的</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">review</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">中留下</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">\&quot;/lgtm\&quot;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">表示确认同意新增成员。&quot;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp; </span><span class="TextSegSigDiff">-</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">name:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">committer-check</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">condition:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">committer-change</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">claim:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;committer的权限或其维护的仓库发生变更，要得到其同意&quot;</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">explain:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;需要</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">{committer}</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">在此</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PR</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">的</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">review</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">中留下</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">\&quot;/lgtm\&quot;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">表示确认同意其权限或维护的仓库发生变更。&quot;</span></td>
+</tr>
+</table>
+<br>
+</body>
+</html>
