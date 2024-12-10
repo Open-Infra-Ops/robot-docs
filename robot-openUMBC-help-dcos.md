@@ -49,8 +49,8 @@
   - 对于上述标签，仓库管理员、Sig成员可以直接添加，其他人使用评论添加标签，如`sig/AI`时，仓库中必须存在此标签，否则添加不上，并且机器人会添加一条因为标签不存在，所以添加不上的评论
 ### review
   - 该机器人监听评论内容里的特定指令进行PR合入检查、PR合入事件
-  - 评论 `/lgtm [cancel]`，为一个Pull Request添加或者删除lgtm标签，这个标签将用于Pull Request合入判断。这个仓库的协作者。Pull Request作者能使用/lgtm cancel命令，但是不能使用/lgtm命令。
-  - 评论 `/approve [cancel]`，为一个Pull Request添加或者删除approved标签，这个标签将用于Pull Request合入判断。这个仓库的协作者
+  - 评论 `/lgtm [cancel]`，为一个Pull Request添加或者删除lgtm标签，这个标签将用于Pull Request合入判断。这个仓库的协作者有此权限。Pull Request作者能使用/lgtm cancel命令，但是不能使用/lgtm命令。
+  - 评论 `/approve [cancel]`，为一个Pull Request添加或者删除approved标签，这个标签将用于Pull Request合入判断。这个仓库的协作者有此权限
   - 评论 `/check-pr`，检测当前PR的标签是否满足条件，如果满足即合入PR。任何人都能在一个Pull Request上触发这种命令
   - 评论 `/rebase [cancel]`，以rebase的方式合入一个Pull Request。作者、仓库管理员、Sig成员有此权限
   - 评论 `/squash [cancel]`，以squash的方式合入一个Pull Request。作者、仓库管理员、Sig成员有此权限
