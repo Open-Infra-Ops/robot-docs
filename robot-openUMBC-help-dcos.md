@@ -33,3 +33,17 @@
   - 评论`/check-cla`，任何人都有权限触发CLA检查
 - 机器人会监听 评论`/cla cancel` 事件，此事件可以删除CLA_YES标签
   - 作者、仓库管理员、Sig成员有此权限去删除CLA_YES标签
+
+
+### label
+- 该机器人监听新建PR、PR代码更新、PR评论、Issue评论事件，给PR或Issue添加或去除标签
+- 新建PR或PR代码更新时，如果PR的提交履历超过阈值，如阈值默认值为1，当前PR提交履历为2次，机器人会给PR添加`stat/needs-squash`标签
+- PR代码更新时，如果PR的标签中已经包含`lgtm`、`ci_successful`等需要删除的标签，机器人会删除他们，并添加一条因为PR代码更新而删除这些标签的评论
+- 机器人会监听Issue评论和PR评论事件，当评论的内容匹配下面的内容时，会添加或删除标签
+  - `/kind **`，例如 `/kind bug` 添加 `kind/bug`标签，`**`可接受大小写字母、数字、中划线、下划线，对于下面的`**`规则通用
+  - `/remove-kind **`，例如 `/remove-kind bug` 删除 `kind/bug`标签
+  - `/priority **`，例如 `/priority high` 添加 `priority/high`标签
+  - `/remove-priority **`，例如 `/remove-priority high` 删除 `priority/high`标签
+  - `/sig **`，例如 `/sig AI` 添加 `sig/AI`标签
+  - `/remove-sig **`，例如 `/remove-sig AI` 删除 `sig/AI`标签
+  - 对于上述标签，仓库管理员、Sig成员可以直接添加，其他人使用评论添加标签，如`sig/AI`时，仓库中必须存在此标签，否则添加不上，并且机器人会添加一条因为标签不存在，所以添加不上的评论
