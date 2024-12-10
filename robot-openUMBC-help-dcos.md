@@ -48,4 +48,15 @@
   - `/remove-sig **`，例如 `/remove-sig AI` 删除 `sig/AI`标签
   - 对于上述标签，仓库管理员、Sig成员可以直接添加，其他人使用评论添加标签，如`sig/AI`时，仓库中必须存在此标签，否则添加不上，并且机器人会添加一条因为标签不存在，所以添加不上的评论
 ### review
-- 该机器人PR合入检查、PR合入事件
+  - 该机器人监听评论内容里的特定指令进行PR合入检查、PR合入事件
+  - 评论 `/lgtm [cancel]`，为一个Pull Request添加或者删除lgtm标签，这个标签将用于Pull Request合入判断。这个仓库的协作者。Pull Request作者能使用/lgtm cancel命令，但是不能使用/lgtm命令。
+  - 评论 `/approve [cancel]`，为一个Pull Request添加或者删除approved标签，这个标签将用于Pull Request合入判断。这个仓库的协作者
+  - 评论 `/check-pr`，检测当前PR的标签是否满足条件，如果满足即合入PR。任何人都能在一个Pull Request上触发这种命令
+  - 评论 `/rebase [cancel]`，以rebase的方式合入一个Pull Request。作者、仓库管理员、Sig成员有此权限
+  - 评论 `/squash [cancel]`，以squash的方式合入一个Pull Request。作者、仓库管理员、Sig成员有此权限
+  - 配置项提供了PR lgtm标签的个数设置，当该配置项大于1时，lgtm标签的内容以lgtm-user组成
+  - 当PR有新的commit提交时我们将会移除已存在的lgtm标签
+  - PR合入
+    - 自动合入：自动检测PR合入的条件，满足合入条件即自动合入
+    - 手动检查触发合入：使用**/check-pr**指令可以触发机器人检查PR当前的合入条件，不满足合入条件时给与相应提示，否则PR合入
+    - 合入时会检查标签的合理性，只能由机器人进行添加对应必要的标签，如lgtm、approved等
