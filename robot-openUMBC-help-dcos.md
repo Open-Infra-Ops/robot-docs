@@ -8,6 +8,10 @@
 - 如果 Issue 或 PR 对应的仓库属于某个Sig组，会打上所属sig组标签：sig/**
 - 如果 Issue 或 PR 对应的仓库属于某个Sig组，上面提到的评论中的 maintainers 和 committers 来自于 Sig 中。如果找不到对应的Sig组，maintainers 取值是仓库的管理者
 
+### Sig 组
+- 正式 https://gitcode.com/openUBMC-test/community/tree/main/sigs
+- test组织 https://gitcode.com/openUBMC/community/tree/main/sigs
+
 ### lifecycle
 - 该机器人监听评论内容里的特定指令关闭一个Pull Request或者Issue，重新打开Issue。
   - 评论 `/close`，用来关闭一个Pull Request或者Issue。作者、仓库管理员、Sig成员有此权限
