@@ -55,7 +55,7 @@
   - 评论 `/rebase [cancel]`，以rebase的方式合入一个Pull Request。作者、仓库管理员、Sig成员有此权限
   - 评论 `/squash [cancel]`，以squash的方式合入一个Pull Request。作者、仓库管理员、Sig成员有此权限
   - 配置项提供了PR lgtm标签的个数设置，当该配置项大于1时，lgtm标签的内容以lgtm-user组成
-  - 当PR有新的commit提交时我们将会移除已存在的lgtm标签
+  - 当PR有新的commit提交和pr重新打开时我们将会移除已存在的lgtm标签
   - PR合入
     - 自动合入：自动检测PR合入的条件，满足合入条件即自动合入
     - 手动检查触发合入：使用**/check-pr**指令可以触发机器人检查PR当前的合入条件，不满足合入条件时给与相应提示，否则PR合入
