@@ -31,8 +31,8 @@
   - 如果签署CLA通过的话，机器人会给PR添加PR的作者都签完CLA的评论
   - 如果当前PR处于CLA_NO时，完成签署CLA后，需要评论`/check-cla`用来重新触发CLA检查，会删除CLA_NO标签，添加CLA_YES标签，删除未签署CLA的评论，添加签署完成的评论
   - 评论`/check-cla`，任何人都有权限触发CLA检查
-- 机器人会监听 评论`/cla cancel` 事件，此事件可以删除CLA_YES标签
-  - 作者、仓库管理员、Sig成员有此权限去删除CLA_YES标签
+- 机器人会监听 评论`/cla cancel` 事件，此事件可以删除CLA_YES标签，并不会删除CLA_NO标签
+  - CLA_YES标签存在，作者、仓库管理员、Sig成员有此权限去删除CLA_YES标签，其他人无权限删除CLA_YES标签
 
 
 ### label
