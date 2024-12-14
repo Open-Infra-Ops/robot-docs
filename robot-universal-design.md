@@ -113,7 +113,7 @@
 │      
 ├─config
 │      config_agent.go
-│      config_agent_test.go
+│      config_agent_test.go![](./images/机器人-顶层架构.svg)
 │      
 ├─framework
 │      dispatcher.go
@@ -135,4 +135,112 @@
 │      
 └─utils
         util.go
+```
+
+### 机器人架构
+- ![robot](./images/机器人-顶层架构.svg)
+
+### hook-delivery
+- 处于机器人系统的网关层，提供控制访问功能
+- 该机器人接收代码托管平台的WebHook请求，校验请求数据格式、并且请求通过认证后，把生产消息给MQ
+
+```yaml
+# 源码目录结构
+
+│  .dockerignore  # docker 打包镜像时，排除test文件
+│  .gitignore
+│  config.go  # MQ 配置项
+│  config_test.go
+│  Dockerfile
+│  go.mod
+│  go.sum
+│  LICENSE
+│  main.go
+│  options.go  # 收集服务启动时配置的参数
+│  options_test.go
+│  README.md
+│  robot.go  # http server 服务代码
+│            # 调用 lib 包的认证方法，传入请求，认证不通过，返回错误；通过后，封装请求header和payload为消息，发给MQ
+│  robot_test.go
+│  
+└─testdata  # 单元测试mock数据文件
+        config.yaml
+        config1.yaml
+        config2.yaml
+        config3.yaml
+        hmac
+```
+
+### access
+- 处于机器人系统的网关层，提供服务订阅、请求过滤功能
+- 该机器人接收dispatcher的请求，解析请求并提取业务所需字段封装成通用结构，如果通用结构中的数据无效，返回错误结果；有效的话则通过其中的组织、仓库、事件类型字段与订阅的服务去匹配，匹配成功的话，发请求给对应的服务，请求体是通用结构数据，匹配不成功的话，流程结束
+- 分发请求使用协程和开源的第三方httpclient库
+
+```yaml
+# 源码目录结构
+
+│  .dockerignore  # docker 打包镜像时，排除test文件
+│  .gitignore
+│  config.go  # 服务订阅配置
+│  config_test.go
+│  Dockerfile
+│  go.mod
+│  go.sum
+│  LICENSE
+│  main.go
+│  options.go  # 收集服务启动时配置的参数
+│  options_test.go
+│  README.md
+│  robot.go  # http server 服务代码
+│            # 解析请求并提取业务所需字段封装成通用结构
+│            # 通过其中的组织、仓库、事件类型字段与订阅的服务去匹配
+│  robot_test.go
+│  
+└─testdata  # 单元测试mock数据文件
+        config.yaml
+        config1.yaml
+        config2.yaml
+        config3.yaml
+        config4.yaml
+        config5.yaml
+        config6.yaml
+        config7.yaml
+        config8.yaml
+        pr_note.json
+```
+
+### welcome
+- 该机器人旨在帮助Issue/PR的作者去通知maintainers或committers来处理Issue/PR
+- 该机器人在用户创建issue 或 pull request的时候会添加如下提示语：
+  > Welcome
+  > Hey ** , Welcome to ** Community.
+  > This project in ** Community are maintained by **[ , and its committers: ** ].
+  > That means the developers can comment below every pull request or issue to trigger Bot Commands.
+  > Please follow instructions at Here to find the details.
+- 如果 Issue 或 PR 对应的仓库属于某个Sig组，会打上所属sig组标签：sig/**
+- 如果 Issue 或 PR 对应的仓库属于某个Sig组，上面提到的评论中的 maintainers 和 committers 来自于 Sig 中。如果找不到对应的Sig组，maintainers 取值是仓库的管理者
+
+```yaml
+# 源码目录结构
+
+│  .dockerignore  # docker 打包镜像时，排除test文件
+│  .gitignore
+│  config.go  # 组织/仓库配置项，评论模板配置项
+│  config_test.go
+│  Dockerfile
+│  go.mod
+│  go.sum
+│  LICENSE
+│  main.go
+│  options.go  # 收集服务启动时配置的参数
+│  options_test.go
+│  README.md
+│  robot.go
+│  robot_helper.go
+│  
+└─testdata
+        config.yaml
+        config1.yaml
+        config12.yaml
+        token
 ```
