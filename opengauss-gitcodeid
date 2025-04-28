@@ -428,3 +428,52 @@ zff_unique	zff_unique
 zhangtingtingting	tt1819798371
 liuzhanfeng2	liuzhanfeng
 mystarry-sky	wang4721
+
+
+
+=============================================
+姓名	gitcode id	允许合入的仓库清单
+
+申正	shenzheng4	ALL
+蒋宏博	hw_hbj	openGauss-connector-odbc
+蒋宏博	hw_hbj	openGauss-connector-jdbc
+蒋宏博	hw_hbj	openGauss-OM
+蒋宏博	hw_hbj	docs
+蒋宏博	hw_hbj	openGauss-workbench
+蒋宏博	hw_hbj	openGauss-tools-sql-compatibility
+蒋宏博	hw_hbj	openGauss-tools-chameleon
+蒋宏博	hw_hbj	openGauss-migration-portal
+蒋宏博	hw_hbj	compatibility-assessment
+王幸苗	wang_xingmiao	openGauss-workbench
+王幸苗	wang_xingmiao	debezium
+王幸苗	wang_xingmiao	openGauss-tools-chameleon
+王幸苗	wang_xingmiao	openGauss-migration-portal
+王幸苗	wang_xingmiao	compatibility-assessment
+陈欢	jemappellehc	ALL
+阙鸣健	quemingjian	ALL
+柳长沣	superblaker	ALL
+李标	libiao2024	openGauss-server
+张凤治	zhangfengzhi123	openGauss-server
+陈栋	chendong76	ALL
+彭炯	totaj	ALL
+胡正超	CarrotGo	ALL
+congzhou2603	congzhou2603	ALL
+陈琛	hwworkholic	ALL
+赖盛好	dodders	ALL
+宋世轩	muyulinzhong	ALL
+陈晓滨	chenxiaobin19	ALL
+孙刚	sungang14	Yat
+孙刚	sungang14	QA
+宁雅黎	ningyali	Yat
+宁雅黎	ningyali	QA
+万方	wan005	Yat
+万方	wan005	QA
+陈紫阳	czywj	Yat
+陈紫阳	czywj	QA
+吕林涛	u012280419	Yat
+吕林涛	u012280419	QA
+王飞活	wangfeihuo	openGauss-server
+王飞活	wangfeihuo	Plugin
+王飞活	wangfeihuo	docs
+窦欣	ywzq1161327784	ALL
+
