@@ -1,0 +1,42 @@
+=== RUN   TestValidate
+=== RUN   TestValidate/config_is_nil
+=== RUN   TestValidate/config_is_empty
+=== RUN   TestValidate/not_set_up_the_repo_item
+=== RUN   TestValidate/the_repo_is_empty
+=== RUN   TestValidate/the_same_org_and_repo_conflicts_in_the_config
+=== RUN   TestValidate/a_correct_config
+--- PASS: TestValidate (0.00s)
+    --- PASS: TestValidate/config_is_nil (0.00s)
+    --- PASS: TestValidate/config_is_empty (0.00s)
+    --- PASS: TestValidate/not_set_up_the_repo_item (0.00s)
+    --- PASS: TestValidate/the_repo_is_empty (0.00s)
+    --- PASS: TestValidate/the_same_org_and_repo_conflicts_in_the_config (0.00s)
+    --- PASS: TestValidate/a_correct_config (0.00s)
+=== RUN   TestGetConfig
+--- PASS: TestGetConfig (0.00s)
+=== RUN   TestGatherOptions
+time="2025-07-14T00:02:24+08:00" level=error msg="invalid service options, err:missing config-file"
+time="2025-07-14T00:02:24+08:00" level=info msg="the service's handle path is webhook"
+time="2025-07-14T00:02:24+08:00" level=error msg="fatal error occurred while loading token" error="error reading : open : no such file or directory"
+time="2025-07-14T00:02:24+08:00" level=error msg="fatal error occurred while deleting token" error="remove : no such file or directory"
+time="2025-07-14T00:02:24+08:00" level=info msg="the service's handle path is gitcode-hook"
+time="2025-07-14T00:02:24+08:00" level=error msg="load config, err:open /testdata/config2.yaml: no such file or directory"
+time="2025-07-14T00:02:24+08:00" level=info msg="the service's handle path is gitcode-hook"
+time="2025-07-14T00:02:24+08:00" level=error msg="load config, err:error converting YAML to JSON: yaml: line 4: mapping values are not allowed in this context"
+time="2025-07-14T00:02:24+08:00" level=info msg="the service's handle path is gitcode-hook"
+time="2025-07-14T00:02:24+08:00" level=error msg="fatal error occurred while loading token" error="error reading token12: open token12: no such file or directory"
+time="2025-07-14T00:02:24+08:00" level=info msg="the service's handle path is gitcode-hook"
+--- PASS: TestGatherOptions (0.00s)
+=== RUN   TestGenerateCommentBySigInfo
+--- PASS: TestGenerateCommentBySigInfo (0.00s)
+=== RUN   TestGenerateWelcomeMessage
+--- PASS: TestGenerateWelcomeMessage (0.00s)
+=== RUN   TestAddSigLabelToIssueOrPR
+--- PASS: TestAddSigLabelToIssueOrPR (0.00s)
+=== RUN   TestCollectUser
+--- PASS: TestCollectUser (0.00s)
+=== RUN   TestGetSigInfo
+--- PASS: TestGetSigInfo (0.00s)
+PASS
+coverage: 79.1% of statements
+ok  	github.com/opensourceways/robot-universal-welcome	0.007s	coverage: 79.1% of statements
