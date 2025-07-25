@@ -1,0 +1,95 @@
+=== RUN   TestAuthenticationDoAuthentication
+=== RUN   TestAuthenticationDoAuthentication/case1
+=== RUN   TestAuthenticationDoAuthentication/case2
+=== RUN   TestAuthenticationDoAuthentication/case3
+=== RUN   TestAuthenticationDoAuthentication/case4
+=== RUN   TestAuthenticationDoAuthentication/case5
+--- PASS: TestAuthenticationDoAuthentication (0.00s)
+    --- PASS: TestAuthenticationDoAuthentication/case1 (0.00s)
+    --- PASS: TestAuthenticationDoAuthentication/case2 (0.00s)
+    --- PASS: TestAuthenticationDoAuthentication/case3 (0.00s)
+    --- PASS: TestAuthenticationDoAuthentication/case4 (0.00s)
+    --- PASS: TestAuthenticationDoAuthentication/case5 (0.00s)
+=== RUN   TestCreatePRComment
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestCreatePRComment] and line[52]" method=TestCreatePRComment
+--- PASS: TestCreatePRComment (0.00s)
+=== RUN   TestCreateIssueComment
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).CreateIssueComment], line[76], args[3]" method=TestCreateIssueComment
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestCreateIssueComment] and line[77]" method=TestCreateIssueComment
+--- PASS: TestCreateIssueComment (0.00s)
+=== RUN   TestCreateIssueCommentFailed
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestCreateIssueCommentFailed] and line[94]" method=TestCreateIssueComment
+time="2025-07-25T22:31:26+08:00" level=error msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestCreateIssueCommentFailed] and line[94]" error="CreateIssueComment failed" method=TestCreateIssueComment
+--- PASS: TestCreateIssueCommentFailed (0.00s)
+=== RUN   TestGetRepoAllMember
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).ListRepoAllMember], line[88], args[1]" method=TestGetRepoAllMember
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestGetRepoAllMember] and line[135]" method=TestGetRepoAllMember
+--- PASS: TestGetRepoAllMember (0.00s)
+=== RUN   TestGetRepoMemberPermission
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).GetRepoMemberPermission], line[136], args[2]" method=TestGetRepoMemberPermission
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestGetRepoMemberPermission] and line[168]" method=TestGetRepoMemberPermission
+--- PASS: TestGetRepoMemberPermission (0.00s)
+=== RUN   TestEventError
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).GetRepoMemberPermission], line[136], args[0]" method=TestEventError
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).CreatePRComment], line[64], args[1]" method=TestEventError
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).CreateIssueComment], line[76], args[3]" method=TestEventError
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).ListRepoAllMember], line[88], args[1]" method=TestEventError
+--- PASS: TestEventError (0.00s)
+=== RUN   TestUpdateIssue
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestUpdateIssue] and line[213]" method=UpdateIssue
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestUpdateIssue] and line[218]" method=UpdateIssue
+time="2025-07-25T22:31:26+08:00" level=error msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestUpdateIssue] and line[218]" error="state and assignee are both empty" method=UpdateIssue
+--- PASS: TestUpdateIssue (0.00s)
+=== RUN   TestUpdatePR
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestUpdatePR] and line[240]" method=UpdatePR
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).UpdatePR], line[249], args[3]" method=UpdatePR
+--- PASS: TestUpdatePR (0.00s)
+=== RUN   TestGetIssueLinkedPRNumber
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestGetIssueLinkedPRNumber] and line[267]" method=GetIssueLinkedPRNumber
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).GetIssueLinkedPRNumber], line[261], args[2]" method=GetIssueLinkedPRNumber
+--- PASS: TestGetIssueLinkedPRNumber (0.00s)
+=== RUN   TestCreateRepoIssueLabel
+time="2025-07-25T22:31:26+08:00" level=info msg="the call func name[github.com/opensourceways/robot-framework-lib/client.TestCreateRepoIssueLabel] and line[294]" method=CreateRepoIssueLabel
+time="2025-07-25T22:31:26+08:00" level=warning msg="the call func name[github.com/opensourceways/robot-framework-lib/client.(*gitcode).CreateRepoIssueLabel], line[272], args[2]" method=CreateRepoIssueLabel
+--- PASS: TestCreateRepoIssueLabel (0.00s)
+=== RUN   TestNewGenericEventCaseOne
+--- PASS: TestNewGenericEventCaseOne (0.00s)
+=== RUN   TestNewGenericEventCaseTwo
+--- PASS: TestNewGenericEventCaseTwo (0.00s)
+=== RUN   TestRev
+    orch_test.go:88: buf: 2
+--- PASS: TestRev (0.00s)
+PASS
+coverage: 26.6% of statements
+ok  	github.com/opensourceways/robot-framework-lib/client	0.020s	coverage: 26.6% of statements
+=== RUN   TestNewConfigmapAgent
+--- PASS: TestNewConfigmapAgent (0.00s)
+=== RUN   TestNewConfigmapAgentLoad
+--- PASS: TestNewConfigmapAgentLoad (0.00s)
+PASS
+coverage: 44.4% of statements
+ok  	github.com/opensourceways/robot-framework-lib/config	0.009s	coverage: 44.4% of statements
+	github.com/opensourceways/robot-framework-lib/utils		coverage: 0.0% of statements
+=== RUN   TestDispatch
+{"file":"dispatcher.go","func":"dispatch:82","level":"warning","msg":"there is no function to handle this request","request":"discard","test":"dispatcher","time":"2025-07-25T22:31:26+08:00"}
+--- PASS: TestDispatch (0.00s)
+=== RUN   TestNewServer
+    service_test.go:121: healthy check exec over
+{"file":"dispatcher.go","func":"ServeHTTP:38","level":"warning","msg":"the request not within the scope of processing","server":"robot-demo","time":"2025-07-25T22:31:27+08:00"}
+    dispatcher_test.go:44: req1 exec over
+    dispatcher_test.go:59: req2 exec over
+{"action":"open","action-detail":"","comment":"","comment-id":"","comment-kind":"","commenter":"","create-time":"2024-10-26T10:28:03+08:00","event-guid":"ae975cad-692f-41a3-ab6a-840412052d85","event-type":"Issue Hook","file":"service_test.go","func":"handleIssueEvent:52","html-url":"https://gitcode.com/ibforuorg/test1/issues/4","id":"515443","level":"info","msg":"handleIssueEvent handle over","number":"4","org":"ibforuorg","repo":"test1","server":"robot-demo","state":"opened","time":"2025-07-25T22:31:27+08:00","update-time":"2024-10-26T10:28:03+08:00"}
+    dispatcher_test.go:74: req3 exec over
+{"action":"open","action-detail":"","comment":"","comment-id":"","comment-kind":"","commenter":"","create-time":"2024-10-26T10:32:40+08:00","event-guid":"416bdbe47-7138-4158-b1d6-a21480109af7","event-type":"Merge Request Hook","file":"service_test.go","func":"handlePREvent:63","html-url":"https://gitcode.com/ibforuorg/test1/merge_requests/4","id":"190370","level":"info","msg":"handlePREvent handle over","number":"4","org":"ibforuorg","repo":"test1","server":"robot-demo","state":"opened","time":"2025-07-25T22:31:27+08:00","update-time":"2024-10-26T10:32:41+08:00"}
+    dispatcher_test.go:89: req4 exec over
+{"action":"","action-detail":"","comment":"oiugbfaijub","comment-id":"d3ab73b290d6fcd8800177e2d34545c755af3af1","comment-kind":"Issue","commenter":"*******************","create-time":"2024-10-26T11:42:05+08:00","event-guid":"db4d69a6-b003-4b9b-9e1e-336523aff2f3","event-type":"Note Hook","file":"service_test.go","func":"handleIssueCommentEvent:57","html-url":"https://gitcode.com/ibforuorg/test1/issues/4#note_d3ab73b290d6fcd8800177e2d34545c755af3af1","id":"515443","level":"info","msg":"handleIssueCommentEvent handle over","number":"4","org":"ibforuorg","repo":"test1","server":"robot-demo","state":"opened","time":"2025-07-25T22:31:27+08:00","update-time":"2024-10-26T11:42:05+08:00"}
+    dispatcher_test.go:115: req5 exec over
+{"action":"open","action-detail":"","comment":"/lgtm\n/approve","comment-id":"71e9657489bcddbed4c0a9d2b1e29eb7c8ab26c3","comment-kind":"MergeRequest","commenter":"****","create-time":"2024-10-26T11:44:15+08:00","event-guid":"72016620-cba0-413d-9290-be53c11b169d","event-type":"Note Hook","file":"service_test.go","func":"handlePRCommentEvent:69","html-url":"https://gitcode.com/ibforuorg/test1/merge_requests/4#note_71e9657489bcddbed4c0a9d2b1e29eb7c8ab26c3","id":"190370","level":"info","msg":"handlePRCommentEvent handle over","number":"4","org":"ibforuorg","repo":"test1","server":"robot-demo","state":"opened","time":"2025-07-25T22:31:27+08:00","update-time":"2024-10-26T11:44:15+08:00"}
+    dispatcher_test.go:130: req6 exec over
+{"action":"","action-detail":"","comment":"","comment-id":"","comment-kind":"","commenter":"","create-time":"","event-guid":"88e1681c-bed2-4ff3-a7d5-1208b9b41a4e","event-type":"Push Hook","file":"service_test.go","func":"handlePushEvent:75","html-url":"https://gitcode.com/ibforuorg/org-repo-role-member-manage","id":"","level":"info","msg":"handlePushEvent handle over","number":"","org":"ibforuorg","repo":"org-repo-role-member-manage","server":"robot-demo","state":"","time":"2025-07-25T22:31:27+08:00","update-time":""}
+{"file":"dispatcher.go","func":"ServeHTTP:38","level":"warning","msg":"the request not within the scope of processing","server":"robot-demo","time":"2025-07-25T22:31:27+08:00"}
+    dispatcher_test.go:143: req7 exec over
+--- PASS: TestNewServer (1.01s)
+PASS
+coverage: 81.8% of statements
+ok  	github.com/opensourceways/robot-framework-lib/framework	1.011s	coverage: 81.8% of statements
