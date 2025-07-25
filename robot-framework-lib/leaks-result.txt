@@ -1,0 +1,8 @@
+
+    ○
+    │╲
+    │ ○
+    ○ ░
+    ░    gitleaks
+
+[90m10:47PM[0m [31mFTL[0m [1mstat ./...: no such file or directory[0m
