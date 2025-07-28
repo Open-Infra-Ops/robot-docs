@@ -1,0 +1,67 @@
+[gosec] 2025/07/28 21:03:59 Including rules: default
+[gosec] 2025/07/28 21:03:59 Excluding rules: default
+[gosec] 2025/07/28 21:03:59 Including analyzers: default
+[gosec] 2025/07/28 21:03:59 Excluding analyzers: default
+[gosec] 2025/07/28 21:03:59 Import directory: /gate/security-code/go-gitcode/openapi
+[gosec] 2025/07/28 21:03:59 Import directory: /gate/security-code/go-gitcode/testdata
+[gosec] 2025/07/28 21:03:59 Import directory: /gate/security-code/go-gitcode/webhook
+[gosec] 2025/07/28 21:04:00 Checking package: testdata
+[gosec] 2025/07/28 21:04:00 Checking file: /gate/security-code/go-gitcode/testdata/test_data.go
+[gosec] 2025/07/28 21:04:00 Checking package: webhook
+[gosec] 2025/07/28 21:04:00 Checking file: /gate/security-code/go-gitcode/webhook/accessor.go
+[gosec] 2025/07/28 21:04:00 Checking file: /gate/security-code/go-gitcode/webhook/auth.go
+[gosec] 2025/07/28 21:04:00 Checking file: /gate/security-code/go-gitcode/webhook/issues_event.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/webhook/note_event.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/webhook/pull_requests_event.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/webhook/push_event.go
+[gosec] 2025/07/28 21:04:01 Checking package: openapi
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/client.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/common_model.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/issues.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/issues_comments.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/issues_labels.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/issues_model.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/org_model.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/organization.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/pull_requests.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/pull_requests_comments.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/pull_requests_labels.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/pull_requests_model.go
+[gosec] 2025/07/28 21:04:01 Checking file: /gate/security-code/go-gitcode/openapi/repository.go
+[gosec] 2025/07/28 21:04:02 Checking file: /gate/security-code/go-gitcode/openapi/repository_branches.go
+[gosec] 2025/07/28 21:04:02 Checking file: /gate/security-code/go-gitcode/openapi/repository_members.go
+[gosec] 2025/07/28 21:04:02 Checking file: /gate/security-code/go-gitcode/openapi/repository_model.go
+[gosec] 2025/07/28 21:04:02 Checking file: /gate/security-code/go-gitcode/openapi/service.go
+[gosec] 2025/07/28 21:04:02 Checking file: /gate/security-code/go-gitcode/openapi/user.go
+[gosec] 2025/07/28 21:04:02 Checking file: /gate/security-code/go-gitcode/openapi/user_model.go
+Results:
+
+
+[/gate/security-code/go-gitcode/webhook/auth.go:79] - G101 (CWE-798): Potential hardcoded credentials (Confidence: LOW, Severity: HIGH)
+    78: 	headerEmptyTokenErrorMessage   = "401 Unauthorized: Missing X-GitCode-Token"
+  > 79: 	headerInvalidTokenErrorMessage = "403 Forbidden: Invalid X-GitCode-Token"
+    80: )
+
+Autofix: 
+
+[/gate/security-code/go-gitcode/webhook/auth.go:64] - G101 (CWE-798): Potential hardcoded credentials (Confidence: LOW, Severity: HIGH)
+    63: 	headerEventGUID      = "X-GitCode-Delivery"
+  > 64: 	headerEventToken     = "X-GitCode-Signature-256"
+    65: 	headerUserAgent      = "User-Agent"
+
+Autofix: 
+
+[/gate/security-code/go-gitcode/testdata/test_data.go:78] - G304 (CWE-22): Potential file inclusion via variable (Confidence: HIGH, Severity: MEDIUM)
+    77: 	if _, err = os.Stat(absPath); !os.IsNotExist(err) {
+  > 78: 		data, err := os.ReadFile(absPath)
+    79: 		if err != nil {
+
+Autofix: 
+
+Summary:
+  Gosec  : dev
+  Files  : 26
+  Lines  : 2857
+  Nosec  : 0
+  Issues : 3
+
