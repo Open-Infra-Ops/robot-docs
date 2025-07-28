@@ -5,6 +5,6 @@
     ○ ░
     ░    gitleaks
 
-[90m10:49PM[0m [32mINF[0m [1m142 commits scanned.[0m
-[90m10:49PM[0m [32mINF[0m [1mscanned ~316793 bytes (316.79 KB) in 306ms[0m
-[90m10:49PM[0m [32mINF[0m [1mno leaks found[0m
+11:28AM INF 142 commits scanned.
+11:28AM INF scanned ~316793 bytes (316.79 KB) in 304ms
+11:28AM INF no leaks found
