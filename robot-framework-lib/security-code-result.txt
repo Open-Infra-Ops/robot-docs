@@ -1,0 +1,52 @@
+[gosec] 2025/07/28 17:12:03 Including rules: default
+[gosec] 2025/07/28 17:12:03 Excluding rules: default
+[gosec] 2025/07/28 17:12:03 Including analyzers: default
+[gosec] 2025/07/28 17:12:03 Excluding analyzers: default
+[gosec] 2025/07/28 17:12:03 Import directory: /gate/security-code/robot-framework-lib/client
+[gosec] 2025/07/28 17:12:03 Import directory: /gate/security-code/robot-framework-lib/config
+[gosec] 2025/07/28 17:12:03 Import directory: /gate/security-code/robot-framework-lib/framework
+[gosec] 2025/07/28 17:12:03 Import directory: /gate/security-code/robot-framework-lib/utils
+[gosec] 2025/07/28 17:12:04 Checking package: config
+[gosec] 2025/07/28 17:12:04 Checking file: /gate/security-code/robot-framework-lib/config/config_agent.go
+[gosec] 2025/07/28 17:12:04 Checking package: utils
+[gosec] 2025/07/28 17:12:04 Checking file: /gate/security-code/robot-framework-lib/utils/util.go
+[gosec] 2025/07/28 17:12:05 Checking package: client
+[gosec] 2025/07/28 17:12:05 Checking file: /gate/security-code/robot-framework-lib/client/auth.go
+[gosec] 2025/07/28 17:12:05 Checking file: /gate/security-code/robot-framework-lib/client/gitcode_client.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/client/http_client.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/client/interface.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/client/model.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/client/orch.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/client/third_service_cla.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/client/third_service_sig_info.go
+[gosec] 2025/07/28 17:12:06 Checking package: framework
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/framework/dispatcher.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/framework/handler.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/framework/logger.go
+[gosec] 2025/07/28 17:12:06 Checking file: /gate/security-code/robot-framework-lib/framework/service.go
+Results:
+
+
+[/gate/security-code/robot-framework-lib/config/config_agent.go:42] - G304 (CWE-22): Potential file inclusion via variable (Confidence: HIGH, Severity: MEDIUM)
+    41: 
+  > 42: 	data, err := os.ReadFile(path)
+    43: 	if err != nil {
+
+Autofix: 
+
+[/gate/security-code/robot-framework-lib/framework/service.go:58-60] - G112 (CWE-400): Potential Slowloris Attack because ReadHeaderTimeout is not configured in the http.Server (Confidence: LOW, Severity: MEDIUM)
+    57: 
+  > 58: 	return &http.Server{
+  > 59: 		Addr: ":" + strconv.Itoa(opt.Port),
+  > 60: 	}
+    61: }
+
+Autofix: 
+
+Summary:
+  Gosec  : dev
+  Files  : 14
+  Lines  : 1992
+  Nosec  : 0
+  Issues : 2
+
