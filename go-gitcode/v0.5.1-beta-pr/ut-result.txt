@@ -24,7 +24,7 @@
 --- PASS: TestUser (0.00s)
 PASS
 coverage: 93.7% of statements
-ok  	github.com/opensourceways/go-gitcode/openapi	6.043s	coverage: 93.7% of statements
+ok  	github.com/opensourceways/go-gitcode/openapi	6.049s	coverage: 93.7% of statements
 === RUN   TestGetAccessor
 --- PASS: TestGetAccessor (0.00s)
 === RUN   TestGitCodeAuthenticationAuth
@@ -99,4 +99,4 @@ ok  	github.com/opensourceways/go-gitcode/openapi	6.043s	coverage: 93.7% of stat
     --- PASS: TestSignSuccess/Test_with_empty_payload (0.00s)
 PASS
 coverage: 99.2% of statements
-ok  	github.com/opensourceways/go-gitcode/webhook	0.011s	coverage: 99.2% of statements
+ok  	github.com/opensourceways/go-gitcode/webhook	0.010s	coverage: 99.2% of statements
